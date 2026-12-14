@@ -1,0 +1,6 @@
+{
+  "name": "SurgeAI",
+  "description": "Unified multi-model AI workspace for chat, live app building, image and video generation, and plugins across Gemini, Claude, ChatGPT, and Grok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
